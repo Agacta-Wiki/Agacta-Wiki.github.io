@@ -8,17 +8,47 @@ Agacta's largest urban areas generally combine several modes rather than relying
 
 ## Major Urban Rail Networks
 
-| City | Metro | Monorail | Tram | Suburban Rail |
-|---|---:|---:|---:|---:|
-| [[Treslio]] | 2 | — | 6 | 6 |
-| [[Setroburg]] | — | 1 | 5 | 5 |
-| [[Nleto]] | — | — | 5 | 5 |
-| [[Merino]] | — | 1 | 3 | 3 |
-| [[Orientoport]] | — | — | 3 | 3 |
-| [[Kalisto]] | — | 3 | — | 2 |
-| [[Stototrip]] | — | — | 4 | 3 |
+|City|Metro|Monorail|Tram|Suburban Rail|
+|---|---|---|---|---|
+|[[Treslio]]|2|—|10|6|
+|[[Setroburg]]|—|1|8|5|
+|[[Nleto]]|—|1|7|5|
+|[[Merino]]|—|1|3|3|
+|[[Orientoport]]|—|—|3|3|
+|[[Kalisto]]|—|3|—|2|
+|[[Stototrip]]|—|—|4|3|
 
 These figures refer to passenger lines or services and do not necessarily represent completely separate physical railway corridors. Branching, shared tracks and common sections are widespread, particularly on tram and suburban rail networks.
+
+
+## Smaller Tram Networks
+
+The survival of historic tramways was not confined to Agacta's largest cities. Several smaller cities, including [[Zogyo]], retained tram infrastructure dating from the earlier expansion of urban public transport.
+
+In some cities, formerly more extensive networks were gradually reduced to one or two routes as less heavily used sections were closed, merged or replaced by bus services.
+
+These surviving tramways have generally been modernised over time and continue to provide everyday public transport rather than functioning primarily as heritage or tourist attractions.
+
+Their continued operation reflects the economic advantages of retaining useful existing infrastructure, even in cities where the construction of an entirely new tramway might be difficult to justify.
+
+|City|Tram lines|
+|---|---|
+|[[Nlastromund]]|2|
+|[[Montanomund]]|2|
+|[[Riala]]|2|
+|[[Mlaxa]]|2|
+|[[Rojer]]|2|
+|[[Nordlako]]|2|
+|[[Abeldrip]]|1|
+|[[Zogyo]]|1|
+|[[Hojomund]]|1|
+|[[Maroburg]]|1|
+|[[Salia Abel]]|1|
+|[[Tleve]]|1|
+
+The existence and extent of tram networks in smaller Agactan cities is as much a consequence of historical municipal transport policy as of present-day population.
+
+Mainland Agacta possesses a total of 53 tram lines across 18 cities.
 
 ---
 
@@ -158,9 +188,9 @@ The limited use of metro reflects the extensive tram and suburban railway infras
 
 Treslio's size, density and passenger volumes eventually justified dedicated metro infrastructure on its busiest corridors.
 
-The Metro operates alongside rather than replacing Treslio's extensive six-line tram and six-line suburban railway networks.
+The Metro operates alongside rather than replacing Treslio's extensive ten-line tram and six-line suburban railway networks.
 
-The Treslio Metro is also notable for containing **Agacta's only underground urban railway stations**. Tram networks throughout the country remain entirely above ground.
+
 
 ---
 
@@ -177,10 +207,10 @@ Monorail systems or lines were eventually constructed in:
 - [[Kalisto]]
 - [[Setroburg]]
 - [[Merino]]
+- [[Nleto]] 
 
-Proposals were also developed for [[Nleto]] and [[Stototrip]], although neither was ultimately constructed.
 
-The three cities which adopted monorail did so for somewhat different reasons.
+The four cities which adopted monorail did so for somewhat different reasons.
 
 ---
 
@@ -250,7 +280,7 @@ The joke became particularly well known because Agactan audiences immediately un
 
 [[Setroburg]] possesses a single monorail line.
 
-Unlike Kalisto, Setroburg never attempted to make monorail the backbone of its entire urban transport system. Its five-line historic surface tramway remained central to local transport.
+Unlike Kalisto, Setroburg never attempted to make monorail the backbone of its entire urban transport system. Its eight-line historic surface tramway remained central to local transport.
 
 The monorail was instead constructed to provide rapid transit through areas poorly served by the existing tram infrastructure.
 
@@ -305,21 +335,32 @@ Monorail therefore provided grade-separated rapid transit at a scale considered 
 
 ---
 
+# Nleto Monorail
+
+[[Nleto]] possesses a single monorail line which provides a principal north–south rapid-transit corridor through the city.
+
+Unlike the monorail systems of [[Setroburg]] and [[Merino]], which were primarily constructed to supplement existing tram infrastructure and serve areas poorly covered by historic tramways, Nleto's monorail was conceived as a major transport backbone.
+
+An underground metro was considered for the corridor but was ultimately rejected because of the projected construction costs.
+
+Monorail offered an alternative means of providing fully segregated rapid transit without the considerable expense and disruption associated with underground railway construction.
+
+The monorail operates alongside Nleto's seven tram lines and five suburban railway lines. While the monorail provides rapid north–south transport, the tram network offers more localised connections across the city.
+
+---
+
 # Unbuilt Monorails
 
-The popularity of monorail technology during the late 20th century produced proposals elsewhere in Agacta.
+The popularity of monorail technology during the late 20th century also produced proposals in [[Stototrip]].
 
-Both [[Nleto]] and [[Stototrip]] considered monorail schemes.
+However, the proposed Stototrip monorail was never constructed.
 
-Neither project proceeded.
+As enthusiasm for monorail technology gradually declined, the technology settled into its modern role within Agactan public transport:
 
-Their cancellation contributed to the eventual decline of the idea that monorail would become a standard feature of Agactan cities.
-
-Instead, the technology settled into its modern role:
-
-- the principal rapid-transit technology of Kalisto;
-- a specialised supplementary line in Setroburg;
-- a specialised supplementary line in Merino.
+- The principal urban rapid-transit technology of [[Kalisto]].
+- A north–south rapid-transit backbone in [[Nleto]].
+- A supplementary cross-city corridor in [[Setroburg]].
+- A supplementary rapid-transit corridor in [[Merino]].
 
 ---
 
@@ -329,8 +370,9 @@ Instead, the technology settled into its modern role:
 
 [[Treslio]] possesses Agacta's most extensive and diverse local transport network.
 
+
 - **2 Metro lines**
-- **6 Tram lines**
+- **10 Tram lines**
 - **6 Suburban rail lines**
 
 One Metro line serves [[Treslio Airport]].
@@ -348,7 +390,7 @@ Treslio suburban services connect with both the [[Merino]] and [[Orientoport]] s
 [[Setroburg]] has:
 
 - **1 Monorail line**
-- **5 Tram lines**
+- **8 Tram lines**
 - **5 Suburban rail lines**
 
 Its tram network is entirely above ground.
@@ -363,16 +405,17 @@ Its suburban network includes [[Nordlako]] and [[Temund]] and forms an important
 
 [[Nleto]] has:
 
-- **5 Tram lines**
+- **1 Monorail line**
+- **7 Tram lines**
 - **5 Suburban rail lines**
 
-Despite being one of Agacta's largest cities, Nleto has neither metro nor monorail.
+Nleto possesses an extensive urban rail network combining its historic surface tramways with a modern monorail and suburban railway services.
 
-Its extensive surviving surface tramway and suburban railway provide the backbone of public transport.
+The monorail forms a principal north–south rapid-transit backbone through the city. An underground metro was considered but rejected because of the projected construction costs.
 
-A proposed monorail was never constructed.
+The seven-line tram network provides local connections throughout the city, complementing the faster monorail corridor.
 
-One suburban corridor eventually meets the [[Stototrip]] suburban network.
+Nleto's suburban railway network extends into the surrounding towns and settlements. One suburban corridor eventually meets the [[Stototrip]] suburban network.
 
 ---
 
@@ -431,6 +474,117 @@ A proposed monorail was never constructed.
 
 Its suburban railway connects with the outer reaches of the [[Nleto]] suburban network.
 
+
+---
+
+# Bus Transport
+
+Bus services form an important part of local public transport throughout Agacta.
+
+Each municipality and county possesses its own bus network, although the extent and frequency of services vary considerably according to population, geography and the availability of alternative public transport.
+
+## Municipal Bus Services
+
+Municipal bus networks primarily serve journeys within individual cities, towns and their constituent neighbourhoods and suburbs.
+
+In cities possessing tram, metro or monorail infrastructure, buses complement these networks by serving areas without direct access to urban railway services.
+
+In smaller cities without urban railway infrastructure, buses form the backbone of municipal public transport.
+
+## County Bus Services
+
+County bus networks connect cities, towns, villages and rural communities.
+
+These services provide connections between smaller settlements and larger urban centres, including connections to railway stations and other public transport services.
+
+County networks are particularly important in rural areas where population density is insufficient to support extensive passenger railway services.
+
+## AgactaBus
+
+[[AgactaBus]] is Agacta's national bus and coach carrier.
+
+The company operates both long-distance intercity coach services and local bus services.
+
+Following the liberalisation of bus transport during the 1990s, AgactaBus became one of several companies competing for municipal and county operating contracts.
+
+The company also maintains less commercially attractive routes, some of which operate at a financial loss.
+
+
+---
+
+# Public Transport Administration and Operation
+
+Local public transport in Agacta combines public-sector organisation with competitive tendering of services.
+
+Since the transport liberalisation reforms of the 1990s, most municipalities and counties have adopted competitive tendering systems through which transport companies bid for operating contracts.
+
+These arrangements apply to municipal and county bus services as well as urban tram, metro and monorail services.
+
+Major suburban and regional railway networks are also subject to competitive tendering, although these contracts are awarded by the central government.
+
+## Network Identity
+
+Despite the involvement of multiple transport companies, local public transport generally retains a common municipal or county identity.
+
+Vehicles normally operate using the branding and liveries of the relevant municipal or county transport network rather than those of the contracted operator.
+
+Consequently, passengers are often unaware of which individual company operates a particular route.
+
+A change of operator following the awarding of a new contract does not necessarily result in a change to the public identity, route numbering or appearance of the service.
+
+This contrasts with commercial long-distance railway and coach services, where individual operators generally maintain their own branding and compete directly for passengers.
+
+
+---
+
+# Public Transport Ticketing
+
+Local public transport ticketing in Agacta is primarily organised around municipal and county transport areas rather than individual operators.
+
+## Municipality Transport Tickets
+
+Municipality transport tickets provide integrated travel within an individual municipality.
+
+As Agactan cities generally incorporate their constituent suburbs within their municipal boundaries, these tickets cover both central urban districts and suburban neighbourhoods.
+
+For example, a resident of an outer suburb of [[Treslio]] who works in the city centre would ordinarily use a Treslio municipality transport ticket.
+
+Municipality tickets are valid across the relevant integrated municipal transport services regardless of the identity of the contracted operator.
+
+## County Transport Tickets
+
+County transport tickets cover a wider geographical area and are particularly useful for passengers commuting between different municipalities.
+
+For example, a resident of [[Zogyo]] working in [[Treslio]] would ordinarily use a Treslio county transport ticket.
+
+County tickets also provide access to municipal transport services in the cities and towns covered by the ticket.
+
+Passengers therefore do not generally require an additional municipality ticket when continuing their journey using local transport after arriving in another city within the relevant county transport area.
+
+## Overlapping Transport Areas
+
+County transport ticket areas do not necessarily correspond exactly to administrative county boundaries.
+
+In areas where commuting patterns extend across county boundaries, the validity of county transport tickets may extend into neighbouring counties.
+
+Some settlements situated within commuting distance of both [[Treslio]] and [[Merino]], for example, offer both county transport tickets.
+
+Residents can select the ticket most appropriate to their regular travel requirements.
+
+This arrangement allows transport ticketing areas to reflect actual travel and commuting patterns rather than strictly following administrative boundaries.
+
+## Long-Distance Transport
+
+Commercial long-distance railway services operate under a separate ticketing system.
+
+Tickets are generally specific to the railway operator from which they were purchased and are not automatically interchangeable between competing companies.
+
+For example, a passenger whose [[Agacta Naciona Fervojo]] service has been cancelled does not automatically have the right to travel on a subsequent [[RapiGo]] service.
+
+In exceptional circumstances, customer service departments may arrange for passengers to be rebooked onto services operated by another company.
+
+The commercial long-distance railway market therefore operates according to a ticketing model broadly comparable to that of the airline industry.
+
 ---
 
 # Overseas Territories
@@ -459,13 +613,15 @@ Agacta's modern local transport network was never designed according to a single
 
 It is the product of more than a century of accumulated decisions.
 
-Historic tramways survived where they remained useful. Obsolete lines disappeared. Other routes were merged, reorganised or extended. Suburban railways expanded towards growing commuter towns. Treslio eventually developed Agacta's only metro. The monorail enthusiasm of the 1980s and 1990s transformed Kalisto while producing more limited systems in Setroburg and Merino.
+Historic tramways survived where they remained useful. Obsolete lines disappeared. Other routes were merged, reorganised or extended. Smaller cities such as Zogyo retained historic tramways that continue to provide everyday public transport. Suburban railways expanded towards growing commuter towns. Treslio eventually developed Agacta's only metro. The monorail enthusiasm of the 1980s and 1990s transformed Kalisto, produced a major north–south rapid-transit corridor in Nleto and resulted in supplementary systems in Setroburg and Merino.
 
 As a result, Agactan cities have noticeably different transport identities.
 
 The underlying approach has generally been pragmatic: **retain existing infrastructure where it works and introduce a different mode where geography, capacity or urban development makes it advantageous.**
 
-This has produced a diverse but integrated urban transport culture in which century-old surface tramways, modern monorails, suburban railways and Treslio's underground Metro form different layers of the same wider public transport tradition.
+This has produced a diverse but integrated urban transport culture in which century-old surface tramways, modern monorails, suburban railways, municipal and county bus networks and Treslio's underground Metro form different layers of the same wider public transport tradition.
+
+Although many services are operated by private companies following competitive tendering, municipal and county authorities retain responsibility for organising integrated local transport networks. Public transport is therefore generally identified with the city or county it serves rather than with the individual company operating it.
 
 ## See Also
 
