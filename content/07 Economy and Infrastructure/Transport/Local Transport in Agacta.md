@@ -20,6 +20,20 @@ Agacta's largest urban areas generally combine several modes rather than relying
 
 These figures refer to passenger lines or services and do not necessarily represent completely separate physical railway corridors. Branching, shared tracks and common sections are widespread, particularly on tram and suburban rail networks.
 
+## National Urban Rail Networks
+
+Mainland Agacta possesses an extensive network of urban rail services, ranging from large metropolitan systems to historic single-line tramways in smaller cities.
+
+| Transport mode | Cities with networks | Lines |
+|---|---:|---:|
+| Tram | 18 | 53 |
+| Suburban rail | 7 | 27 |
+| Monorail | 4 | 6 |
+| Metro | 1 | 2 |
+| **Total** | — | **88** |
+
+These figures exclude the devolved railway and light-rail networks of Agacta's overseas territories.
+
 
 ## Smaller Tram Networks
 
@@ -89,7 +103,7 @@ This distinguishes the country's tramways from the premetro and Stadtbahn-style 
 
 Instead, Agactan cities have generally improved tram performance through surface measures such as dedicated alignments, reserved lanes, traffic priority and the reorganisation of routes.
 
-The only conventional underground urban rail system in Agacta is the [[Treslio Metro]].
+Although Agactan tramways operate entirely above ground, this restriction does not apply to suburban railways. Several suburban railway networks include underground sections and stations, particularly in the centres of larger cities.
 
 ## Long-Distance Tram Services
 
@@ -118,6 +132,10 @@ The term does not imply that trains only travel short distances into immediate s
 Suburban lines can extend substantial distances from their principal city, serving outer suburbs, satellite towns and other populous settlements within the surrounding county or metropolitan region.
 
 Their defining characteristic is their **commuter function rather than their distance**.
+
+In several major Agactan cities, suburban railway services operate through underground tunnels and stations in central urban areas before emerging onto surface railway lines towards the suburbs and surrounding towns.
+
+These underground sections allow suburban trains to serve densely developed city centres without requiring extensive surface railway infrastructure. Although some sections resemble metro systems, the services remain part of the wider suburban railway network, with longer routes and more widely spaced stations than conventional urban metro services.
 
 A typical suburban service:
 
