@@ -133,11 +133,7 @@ Christmas is celebrated in broadly similar ways by Unitarians, Catholics, Reform
 
 **Catholics**, and particularly **Reformed Catholics**, have maintained the tradition of **Midnight Mass** on Christmas Eve. **Unitarians** do not traditionally hold midnight Christmas services, typically worshipping on Christmas Eve afternoon or Christmas Day morning. Religious participation varies between families, and many Agactans celebrate Christmas without attending church.
 
-## Christmas decorations
 
-Christmas decorations in Agacta are broadly similar to those found elsewhere in Europe and North America. Decorated Christmas trees, fairy lights, baubles, tinsel, wreaths and illuminated festive displays are commonplace in homes, businesses and public spaces.
-
-The most distinctive aspect of Agactan Christmas decorations is not their appearance but the length of time for which they remain on display. Decorations generally remain in place throughout January and are traditionally removed following Candlemas.
 
 ## Food
 
