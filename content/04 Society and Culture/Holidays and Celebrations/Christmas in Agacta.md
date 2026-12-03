@@ -61,7 +61,7 @@ Christmas Eve is a popular night for going out, with many people meeting friends
 
 **Christmas Day, 25 December**, is a national holiday centred principally on family meals and gift-giving.
 
-Religious Agactans may also attend Christmas services. Within the country's largest denomination, Unitarianism, services tend to emphasise compassion, generosity and goodwill. The timing of services varies by denomination, although wider Christmas customs are broadly shared.
+Religious Agactans may also attend Christmas services. The nature and timing of these services vary by denomination, although wider Christmas customs are broadly shared.
 
 Children traditionally receive presents from **[[Grandfather Talmar]]**, Agacta's Christmas gift-bringer.
 
@@ -85,6 +85,12 @@ A more recent custom is deliberately choosing fast food or unusually indulgent f
 
 **New Year's Day** is considerably quieter. A large late brunch is traditional, particularly after the previous night's celebrations. Eating a substantial first meal of the year is associated with prosperity for the year ahead. Small concerts are also commonly held in town and community halls.
 
+### Charity and community activities
+
+Christmas is a major period for charitable fundraising and volunteering in Agacta. Churches, schools, businesses, sporting clubs and community organisations organise fundraising events, food and clothing collections, charity walks and concerts throughout the festive season.
+
+Volunteers also help provide meals for homeless people, elderly people living alone and families experiencing financial difficulties. Charitable collections are common at Christmas church services.
+
 ## The Long Christmas
 
 Christmas does not end with New Year in Agacta.
@@ -97,6 +103,8 @@ Schools, workplaces and ordinary life nevertheless resume during this period. Th
 
 Television and radio broadcasters continue their Christmas programming throughout January, including seasonal films, music and entertainment specials. International Christmas songs and films remain popular, and hearing Christmas music on the radio or watching a Christmas film in late January is considered entirely ordinary.
 
+An annual nationally televised Christmas concert features performances by Agactan choirs, singers and musicians. Christmas concerts and other seasonal entertainment also continue throughout January.
+
 ## Candlemas
 
 **[[Candlemas]]**, celebrated on **2 February**, is both a national holiday and the traditional conclusion of Christmas.
@@ -105,15 +113,31 @@ Religious services are held by several Christian denominations. Candles are trad
 
 Candlemas is also the occasion for the **second great festive dinner** of the Agactan Christmas season. Its importance within the household is comparable to Christmas dinner itself. Compared with Christmas Day, the emphasis is less on presents and more on gathering with family for a substantial meal; Agactans who have lived in the United States sometimes describe the occasion as a *Christmassy Thanksgiving*. Christmas decorations, music and films remain part of the celebration.
 
+Although Candlemas is not traditionally a major gift-giving occasion, children commonly receive sweets and chocolates from family members.
+
 Most families deliberately serve a different main course at Candlemas from the one they ate at Christmas. A family that has roast duck for Christmas, for example, might choose trout, pork or beef for Candlemas.
 
 Christmas decorations are customarily taken down on **3 February**, although practices vary by household and region.
+
+## Christmas decorations
+
+Christmas decorations in Agacta are broadly similar to those found elsewhere in Europe and North America. Decorated Christmas trees, fairy lights, baubles, tinsel, wreaths and illuminated festive displays are commonplace in homes, businesses and public spaces.
+
+Nativity scenes are also displayed in churches and many religious households.
+
+The most distinctive aspect of Agactan Christmas decorations is the length of time for which they remain on display. Decorations generally remain in place throughout January and are traditionally removed following Candlemas.
 
 ## Religious observance
 
 Christmas is celebrated in broadly similar ways by Unitarians, Catholics, Reformed Catholics and nonreligious Agactans. Differences between the denominations generally concern church services rather than family meals, decorations, gifts or other festive customs.
 
 **Catholics**, and particularly **Reformed Catholics**, have maintained the tradition of **Midnight Mass** on Christmas Eve. **Unitarians** do not traditionally hold midnight Christmas services, typically worshipping on Christmas Eve afternoon or Christmas Day morning. Religious participation varies between families, and many Agactans celebrate Christmas without attending church.
+
+## Christmas decorations
+
+Christmas decorations in Agacta are broadly similar to those found elsewhere in Europe and North America. Decorated Christmas trees, fairy lights, baubles, tinsel, wreaths and illuminated festive displays are commonplace in homes, businesses and public spaces.
+
+The most distinctive aspect of Agactan Christmas decorations is not their appearance but the length of time for which they remain on display. Decorations generally remain in place throughout January and are traditionally removed following Candlemas.
 
 ## Food
 
@@ -138,7 +162,9 @@ Popular festive main courses include:
 - curried goat
 - sea bass with tamarind glaze
 
-Common accompaniments include potatoes, **paskuli**, bread, **pano-frito**, vegetables, pâtés, cured meats and olives.
+Common accompaniments include roast potatoes, garlic butter potatoes, **paskuli**, bread, **pano-frito**, roasted root vegetables, caramelised cabbage, green beans, honeyed carrots, pâtés, cured meats and olives. Stuffings incorporating herbs, chestnuts, walnuts and vegetables are also popular.
+
+Dark rye bread, tomato bread, barley bread and other traditional Agactan breads may accompany festive meals, depending on family preferences and the main course being served.
 
 Turkey has become more common, particularly in cities, through overseas influence, but has not displaced the wider variety traditionally found on Agactan festive tables.
 
@@ -182,7 +208,7 @@ Numerous varieties of Dueta Spicpano are available throughout Agacta. Most retai
 - Orange-cream filling with vanilla-cream topping (associated with Treslio)
 - White chocolate cream filling with lemon jam (associated with Setroburg)
 
-
+Dueta Spicpano is a seasonal product, becoming widely available in bakeries and supermarkets from early December and remaining on sale throughout January until Candlemas.
 
 
 ## Grandfather Talmar
@@ -201,6 +227,8 @@ On Christmas Eve it travels by sea from Tlemund to the mainland and Agacta's oth
 
 Talmar does not enter houses through chimneys. He is instead said to possess the ability to walk through walls.
 
+Although Talmar is associated with a workshop in Tlemund, folklore does not establish whether he works alone or receives assistance. Unlike many modern portrayals of Santa Claus, the precise workings of his workshop and the preparation of his Christmas deliveries remain largely unexplained.
+
 ### Tlemund and the Christmas Eve departure
 
 Talmar's association with [[Tlemund]] has produced a substantial Christmas tourism industry. Families from mainland Agacta travel north during December to visit his traditional home and workshop.
@@ -218,6 +246,8 @@ Children are jokingly reminded that Talmar has returned to work and is watching 
 Talmar ceremonially reopens his workshop for the coming Christmas. Later that day, a small number of selected children, particularly children who have experienced serious illness or have been recognised for bravery, receive the **"first toys of the year."**
 
 These can be substantial presents such as bicycles, scooters and games consoles, or even family holidays.
+
+The children receiving these presents are traditionally told by Talmar that he will see them again on Christmas Eve.
 
 ### Talmar in modern Agactan culture
 
@@ -247,6 +277,8 @@ On Christmas Eve, children clean and polish a pair of shoes and leave them near 
 
 During the night, Talmar fills the shoes with **sweets, nuts and small toys**, with larger presents left nearby.
 
+Some families also leave refreshments for Talmar on Christmas Eve. In the tropical territories of [[Aquatrip]] and the [[Savtrio Islands]], rum and tropical cocktails are traditional choices.
+
 ## Regional traditions
 
 ### Setroburg
@@ -257,13 +289,27 @@ Setroburg also differs from most of Agacta in when decorations are removed. Hist
 
 Today they are generally removed a week or two after Candlemas. However, an unusually warm day in early February is still traditionally taken as a sign that the decorations should come down immediately.
 
+Setroburg is also known for its **Floating Choirs**, a series of Christmas carol performances held aboard boats on Lake Setro, traditionally between 20 and 29 December. The performances can be enjoyed from the lakeshore.
+
 ### Stototrip
 
 In [[Stototrip]], street bonfires on 12 December traditionally mark the beginning of Christmas.
 
 The city's proximity to [[Sensin]] and its Esperanto-speaking population are also reflected in Christmas celebrations. Carols can be heard in both Ido and Esperanto, while bilingual Christmas cards are common.
 
+### Kalisto
+
+Christmas festivities in [[Kalisto]] and the surrounding northern areas include outdoor carol singing, winter markets and recreational activities such as sledding and organised sled races.
+
+
+### Nleto
+
+[[Nleto]] is particularly associated with Grandfather Talmar's appearances at its Christmas market. He is known for interacting with shoppers and occasionally helping vendors at their stalls.
+
+
+
 ## Overseas territories
+
 
 ### Ulos
 
@@ -271,9 +317,13 @@ Christmas and [[Cultural and Ancestral Week]] in [[Ulos]] reflect the territory'
 
 Storytelling is particularly important during Cultural and Ancestral Week, incorporating both Agactan traditions and Inuit and Avarkan oral traditions. The week has developed into an important celebration of the territory's mixed cultural heritage.
 
+Ulos also celebrates the **Night of 100 Fires** on 21 December, marking the winter solstice. Communities traditionally light bonfires and lanterns during the long polar night, with the occasion celebrating the gradual return of daylight.
+
 ### Tlemund
 
 [[Cultural and Ancestral Week]] is similarly important in [[Tlemund]], where Inuit traditions play a particularly prominent role.
+
+Families of mixed Agactan and Inuit heritage traditionally alternate between Agactan and Inuit cultural traditions on successive evenings of Cultural and Ancestral Week.
 
 Tlemund is also the centre of **Grandfather Talmar culture**, attracting large numbers of Christmas visitors from mainland Agacta. His Christmas Eve departure and 1 June return are among the territory's largest annual public events.
 
@@ -281,7 +331,7 @@ Tlemund is also the centre of **Grandfather Talmar culture**, attracting large n
 
 The tropical climate of [[Aquatrip]] gives Christmas a markedly different appearance from mainland celebrations.
 
-In [[Aquatrip]], the festive season is traditionally marked by the **Lighting of the Palms** in mid-December, when palm trees are decorated with fairy lights..
+Palm trees decorated with Christmas lights are a common feature of the festive season in Aquatrip.
 
 A distinctive feature is the tradition of attending **two Christmas services**, one around midnight on Christmas Eve and another on Christmas morning.
 
@@ -295,9 +345,11 @@ Candlemas has a similar pattern of church services, colourful clothing and commu
 
 The [[Savtrio Islands]] share several Christmas traditions with [[Aquatrip]], including the two Christmas services, colourful summer clothing and communal Christmas meals on the beach.
 
-Savtrio is also a major Christmas tourism destination for mainland Agactans seeking a tropical Christmas. Visitors frequently participate in the local services and beach celebrations, while restaurants in tourist areas accommodate visitors who do not have cooking facilities by preparing dishes for them to contribute to communal meals.
+Savtrio is also a major Christmas tourism destination for mainland Agactans seeking a tropical Christmas. Visitors frequently participate in the local services and beach celebrations.
 
-Local festive foods include spiced mango cakes, honey bites and cardamom milk drinks, while [[Cultural and Ancestral Week]] prominently features drumming, dance and ancestral art.
+In the weeks preceding Christmas, shops in tourist resorts commonly sell the brightly coloured dresses traditionally worn by girls and young women at the Christmas morning service. These are particularly popular with mainland visitors whose children participate in the local celebrations.
+
+Cultural and Ancestral Week prominently features local music, dance and traditions alongside those of mainland Agacta.
 
 Savtrio also occupies an important place in Talmar folklore. He is said to arrive there on St Stephen's Day for his annual holiday, prompting a large welcome parade.
 
