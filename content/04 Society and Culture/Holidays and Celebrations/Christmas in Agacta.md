@@ -204,7 +204,7 @@ Numerous varieties of Dueta Spicpano are available throughout Agacta. Most retai
 - Orange-cream filling with vanilla-cream topping (associated with Treslio)
 - White chocolate cream filling with lemon jam (associated with Setroburg)
 
-Dueta Spicpano is a seasonal product, becoming widely available in bakeries and supermarkets from early December and remaining on sale throughout January until Candlemas.
+Dueta Spicpano is traditionally eaten throughout the Christmas season, from mid-December until Candlemas. In recent decades, however, retailers have progressively extended its selling season, with many supermarkets now stocking it as early as November.
 
 
 ## Grandfather Talmar
