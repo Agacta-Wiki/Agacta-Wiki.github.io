@@ -29,7 +29,7 @@ From this point, *Felican Kristnasin!* ("Merry Christmas!") becomes a normal sea
 
 Christmas markets, decorations and seasonal events become increasingly prominent during the following days. Christmas is commercialised to much the same extent as in other contemporary European countries, but Christmas advertising, music and films are not generally associated with November in Agacta.
 
-Schools generally finish for Christmas around **22 December** and resume around **2 January**, with dates varying according to the calendar. A further school holiday of approximately a week takes place around Candlemas.
+Schools generally finish for Christmas around **22 December** and resume around **2 January**, with dates varying according to the calendar. Schools also close for the entire week in which Candlemas falls.
 
 ### Cultural and Ancestral Week
 
@@ -51,12 +51,17 @@ Seven candles are progressively lit during the week:
 
 The final day, **29 December**, is a national holiday and commonly concludes with a large family meal followed by storytelling, music or dancing.
 
+The President delivers a televised Cultural and Ancestral Week address at 20:00 on 23 December, broadcast simultaneously on ATV, AKD and Sutro.
+
 ### Christmas Eve
 
 Christmas Eve is a popular night for going out, with many people meeting friends at pubs, bars, restaurants or parties. It is an important social occasion, although Christmas Day remains the principal family celebration.
 
 **Basketball is a major feature of the Christmas sporting calendar**, with a busy programme of fixtures throughout Christmas week, including prominent Christmas Eve games and occasional local derbies.
 
+On Christmas Eve, the Minister for Transport traditionally announces that Grandfather Talmar has been authorised to undertake his annual Christmas journey.
+
+Sutro's traditional Christmas Eve cartoon programme begins at 16:30 and is one of the most established festive television broadcasts in Agacta.
 ### Christmas Day
 
 **Christmas Day, 25 December**, is a national holiday centred principally on family meals and gift-giving.
@@ -65,7 +70,7 @@ Religious Agactans may also attend Christmas services. The nature and timing of 
 
 Children traditionally receive presents from **[[Grandfather Talmar]]**, Agacta's Christmas gift-bringer.
 
-Children traditionally open their presents on Christmas morning, while the main Christmas meal is generally eaten in the evening.
+Children traditionally receive presents from **[[Grandfather Talmar]]**, Agacta's Christmas gift-bringer, and open them on Christmas morning. The main Christmas meal is generally eaten in the evening.
 
 Approximately half of pubs and restaurants remain open on Christmas Day, and eating out is a popular alternative to preparing Christmas dinner at home.
 
@@ -79,17 +84,24 @@ The day tends to be more outwardly social than Christmas Day. Visiting friends, 
 
 Sport forms a major part of St Stephen's Day in a manner comparable to Boxing Day and St Stephen's Day sporting traditions in Britain and Ireland, particularly in **soccer and basketball**. Agactan Rules and rugby league are summer sports and do not have an equivalent winter festive fixture tradition.
 
-In the [[Savtrio Islands]], the day is also associated with the arrival of [[Grandfather Talmar]] for his traditional post-Christmas holiday.
+In the [[Savtrio Islands]], the day is also associated with the arrival of [[Grandfather Talmar]] for his traditional post-Christmas holiday. His arrival is marked by a welcome parade broadcast nationally by Sutro.
 
 ### 30 December–1 January
 
 The period between Cultural and Ancestral Week and New Year's Day is generally relaxed.
 
+The Prime Minister delivers a New Year statement at midday on 31 December, broadcast simultaneously on ATV, AKD and Sutro.
+
 **New Year's Eve** is considerably more formal. Fireworks are common in towns and cities, and dressing up for the evening is traditional. Families commonly eat the final meal of the year together before going to bars, house parties or celebrations at home. Champagne and other sparkling wines are strongly associated with the occasion.
 
 A more recent custom is deliberately choosing fast food or unusually indulgent food for the final meal, based on the joking idea that because it is the last day of the year, **"it doesn't count."**
 
+Christmas music remains a prominent feature of New Year's Eve celebrations. A traditional custom is to jump at midnight, symbolically entering the new year.
+
+The major television broadcasters produce their own New Year's Eve entertainment programmes and midnight countdowns.
+
 **New Year's Day** is considerably quieter. A large late brunch is traditional, particularly after the previous night's celebrations. Eating a substantial first meal of the year is associated with prosperity for the year ahead. Small concerts are also commonly held in town and community halls.
+
 
 ### Charity and community activities
 
@@ -109,7 +121,7 @@ Schools, workplaces and ordinary life nevertheless resume during this period. Th
 
 Television and radio broadcasters continue their Christmas programming throughout January, including seasonal films, music and entertainment specials. International Christmas songs and films remain popular, and hearing Christmas music on the radio or watching a Christmas film in late January is considered entirely ordinary.
 
-An annual nationally televised Christmas concert features performances by Agactan choirs, singers and musicians. Christmas concerts and other seasonal entertainment also continue throughout January.
+Christmas concerts and other seasonal entertainment continue throughout January.
 
 ## Candlemas
 
@@ -146,9 +158,15 @@ Christmas entertainment remains prominent throughout the Agactan festive season,
 
 The continued presence of Christmas entertainment throughout January distinguishes Agactan broadcasting from that of many other countries, where festive programming largely concludes shortly after New Year.
 
+The three most prominent Christmas television traditions are divided between Agacta's three principal television broadcasters:
+
+- **ATV** – The Talmar Clause
+- **AKD** – The annual Talmar interview
+- **Sutro** – The Christmas Eve cartoon block
+
 ### Christmas Eve cartoon block
 
-One of the longest-established Christmas television traditions in Agacta is the annual Christmas Eve cartoon block.
+One of the longest-established Christmas television traditions in Agacta is Sutro's annual Christmas Eve cartoon block, which begins at 16:30 on 24 December.
 
 The tradition originated in the 1970s, initially consisting of the 1964 Christmas episode of The Flintstones, two or three Looney Tunes cartoons and an episode of Scooby-Doo. The selection evolved as additional Christmas specials became available.
 
@@ -237,7 +255,7 @@ As original-language versions with subtitles became increasingly predominant dur
 
 Both Groundhog Day and The Longest Candlemas are now commonly used in Agacta.
 
-The film is widely regarded as the quintessential Candlemas film.
+The film is widely regarded as the quintessential Candlemas film and is a regular feature of Candlemas Day television programming. Broadcasting rights rotate between Agactan television networks.
 
 ### The Talmar Clause
 
@@ -247,7 +265,7 @@ An affectionate and deliberately self-referential remake of The Santa Clause (19
 
 It was the first mainstream cinematic production to feature Grandfather Talmar as the central figure in its plot.
 
-The film was an immediate success upon its cinematic release and has been a fixture of Agactan Christmas television programming since 2001.
+The film was an immediate success upon its cinematic release and has been a fixture of ATV's Christmas television programming since 2001.
 
 Its dialogue is widely quoted in Agactan popular culture, including outside the Christmas season.
 
@@ -365,14 +383,12 @@ On Christmas Eve it travels by sea from Tlemund to the mainland and Agacta's oth
 
 Talmar does not enter houses through chimneys. He is instead said to possess the ability to walk through walls.
 
-Although Talmar is associated with a workshop in Tlemund, folklore does not establish whether he works alone or receives assistance. Unlike many modern portrayals of Santa Claus, the precise workings of his workshop and the preparation of his Christmas deliveries remain largely unexplained.
 
-### Tlemund and the Christmas Eve departure
+### Christmas tourism in Tlelmund
 
-Talmar's association with [[Tlemund]] has produced a substantial Christmas tourism industry. Families from mainland Agacta travel north during December to visit his traditional home and workshop.
+Talmar's return to [[Tlelmund]] on **1 June** is marked by a major parade and is broadcast nationally by Star Network. Families from mainland Agacta travel north during December to visit his traditional home and workshop.
 
-
-After completing his deliveries, Talmar is traditionally said to travel to the [[Savtrio Islands]], where he remains on holiday from St Stephen's Day until **1 June**.
+After completing his Christmas deliveries, Talmar is traditionally said to travel to the [[Savtrio Islands]], where he remains on holiday from St Stephen's Day until **1 June**.
 
 ### The June return
 
@@ -399,7 +415,7 @@ Children traditionally contacted Talmar by post. Letters remain popular, particu
 
 One of Agacta's most established Christmas broadcasting traditions is the annual interview with [[Grandfather Talmar]] on 22 December.
 
-Originating as a local radio interview in Treslio during the 1950s, the broadcast gradually developed into a nationally televised 90-minute entertainment programme on ATV1, simulcast on radio.
+Originating as a local radio interview in Treslio during the 1950s, the broadcast gradually developed into a nationally televised 90-minute entertainment programme on AKD, simulcast on radio.
 
 The programme traditionally takes place during the school day, with pupils watching collectively before breaking up for the Christmas holidays. It features interviews with Talmar, celebrity guests, musical performances, choirs, comedy sketches and other entertainment.
 
@@ -442,11 +458,10 @@ Setroburg also differs from most of Agacta in when decorations are removed. Hist
 
 Today they are generally removed a week or two after Candlemas. However, an unusually warm day in early February is still traditionally taken as a sign that the decorations should come down immediately.
 
-Setroburg is also known for its **Floating Choirs**, a series of Christmas carol performances held aboard boats on Lake Setro, traditionally between 20 and 29 December. The performances can be enjoyed from the lakeshore.
+Christmas cruises on Lake Setro are popular during the festive season, ranging from family outings to evening Christmas parties. Some feature live music and carol performances.
 
 ### Stototrip
 
-In [[Stototrip]], street bonfires on 12 December traditionally mark the beginning of Christmas.
 
 The city's proximity to [[Sensin]] and its Esperanto-speaking population are also reflected in Christmas celebrations. Carols can be heard in both Ido and Esperanto, while bilingual Christmas cards are common.
 
@@ -478,25 +493,25 @@ Christmas and [[Cultural and Ancestral Week]] in [[Ulos]] reflect the territory'
 
 Storytelling is particularly important during Cultural and Ancestral Week, incorporating both Agactan traditions and Inuit and Avarkan oral traditions. The week has developed into an important celebration of the territory's mixed cultural heritage.
 
-Ulos also celebrates the **Night of 100 Fires** on 21 December, marking the winter solstice. Communities traditionally light bonfires and lanterns during the long polar night, with the occasion celebrating the gradual return of daylight.
+The winter solstice on 21 December is traditionally marked in Ulos with outdoor gatherings and bonfires. The occasion marks the turning point of the long polar night and the gradual return of daylight.
 
 ### Tlemund
 
 [[Cultural and Ancestral Week]] is similarly important in [[Tlemund]], where Inuit traditions play a particularly prominent role.
 
-Families of mixed Agactan and Inuit heritage traditionally alternate between Agactan and Inuit cultural traditions on successive evenings of Cultural and Ancestral Week.
+Families of mixed Agactan and Inuit heritage frequently incorporate traditions from both cultures into their celebrations.
 
-Tlemund is also the centre of **Grandfather Talmar culture**, attracting large numbers of Christmas visitors from mainland Agacta. His Christmas Eve departure and 1 June return are among the territory's largest annual public events.
+Tlelmund is also the centre of **Grandfather Talmar culture**, attracting large numbers of Christmas visitors from mainland Agacta. His annual return on 1 June is one of the territory's largest public events.
 
 ### Aquatrip
 
 The tropical climate of [[Aquatrip]] gives Christmas a markedly different appearance from mainland celebrations.
 
-Palm trees decorated with Christmas lights are a common feature of the festive season in Aquatrip.
+The festive season in Aquatrip is marked by the **Lighting of the Palms** in mid-December, when palm trees are decorated with Christmas lights.
 
 A distinctive feature is the tradition of attending **two Christmas services**, one around midnight on Christmas Eve and another on Christmas morning.
 
-The Christmas Eve service is the more traditional of the two. Christmas morning celebrates the birth of Jesus with a characteristically Amarcan welcome involving extensive singing and brightly coloured summer clothing. Girls and young women aged 20 and under traditionally wear bright dresses and attend barefoot.
+The Christmas Eve service is the more traditional of the two. Christmas morning celebrates the birth of Jesus with a characteristically Amarcan welcome involving extensive singing and brightly coloured summer clothing. Girls and young women traditionally wear bright dresses and attend barefoot.
 
 Afterwards, communities hold large **Christmas meals on the beach**. Families bring dishes to communal tables and deliberately provide more food than they require themselves so that people unable to provide their own meal can participate freely.
 
@@ -512,9 +527,9 @@ In the weeks preceding Christmas, shops in tourist resorts commonly sell the bri
 
 Cultural and Ancestral Week prominently features local music, dance and traditions alongside those of mainland Agacta.
 
-Savtrio also occupies an important place in Talmar folklore. He is said to arrive there on St Stephen's Day for his annual holiday, prompting a large welcome parade.
+Savtrio also occupies an important place in Talmar folklore. He is said to arrive there on St Stephen's Day for his annual holiday, prompting a large welcome parade broadcast nationally by Sutro.
 
-His traditional summer residence is said to have been built for him by St Stephen as a reward for his work.
+According to one folk legend, Talmar's summer residence was built for him by St Stephen as a reward for his work.
 
 Talmar remains in Savtrio until his return to [[Tlemund]] on 1 June.
 
