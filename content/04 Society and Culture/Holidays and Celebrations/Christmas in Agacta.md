@@ -65,6 +65,12 @@ Religious Agactans may also attend Christmas services. The nature and timing of 
 
 Children traditionally receive presents from **[[Grandfather Talmar]]**, Agacta's Christmas gift-bringer.
 
+Children traditionally open their presents on Christmas morning, while the main Christmas meal is generally eaten in the evening.
+
+Approximately half of pubs and restaurants remain open on Christmas Day, and eating out is a popular alternative to preparing Christmas dinner at home.
+
+Visiting extended family is common, although arrangements vary considerably between households.
+
 ### St Stephen's Day
 
 **St Stephen's Day, 26 December**, is also a national holiday.
@@ -365,7 +371,6 @@ Although Talmar is associated with a workshop in Tlemund, folklore does not esta
 
 Talmar's association with [[Tlemund]] has produced a substantial Christmas tourism industry. Families from mainland Agacta travel north during December to visit his traditional home and workshop.
 
-A large parade is held on Christmas Eve to mark Talmar's departure aboard the Lightship.
 
 After completing his deliveries, Talmar is traditionally said to travel to the [[Savtrio Islands]], where he remains on holiday from St Stephen's Day until **1 June**.
 
@@ -383,13 +388,26 @@ The children receiving these presents are traditionally told by Talmar that he w
 
 ### Talmar in modern Agactan culture
 
-On the final day of school before the Christmas holidays, Talmar traditionally appears for a humorous national radio interview which is played in classrooms around the country.
 
 He is portrayed as friendly, patient, slightly eccentric and somewhat old-fashioned. Running jokes frequently involve his attempts to understand new technology and changes in children's lives.
 
 Talmar is also known to appear at the **[[Nleto]] Christmas market**, sometimes unexpectedly helping vendors at their stalls.
 
 Children traditionally contacted Talmar by post. Letters remain popular, particularly among younger children, although email has become increasingly accepted.
+
+### The annual Talmar interview
+
+One of Agacta's most established Christmas broadcasting traditions is the annual interview with [[Grandfather Talmar]] on 22 December.
+
+Originating as a local radio interview in Treslio during the 1950s, the broadcast gradually developed into a nationally televised 90-minute entertainment programme on ATV1, simulcast on radio.
+
+The programme traditionally takes place during the school day, with pupils watching collectively before breaking up for the Christmas holidays. It features interviews with Talmar, celebrity guests, musical performances, choirs, comedy sketches and other entertainment.
+
+Although Talmar discusses kindness, good behaviour and respect for others, much of the programme is humorous. Talmar is portrayed as a somewhat grumpy, old-fashioned and slightly working-class character, with recurring jokes concerning his difficulties adapting to modern technology and changing social habits.
+
+Talmar is generally portrayed by a skilled actor who is not immediately recognisable to the general public, often retaining the role for several consecutive years.
+
+Until 2012, Talmar was traditionally depicted smoking a pipe. That year's broadcast featured Talmar announcing that he had given up smoking, and the pipe has subsequently disappeared from his appearance.
 
 ### Appearance
 
@@ -401,15 +419,18 @@ A **robin** traditionally accompanies him on his journeys.
 
 Talmar is usually portrayed as patient, humorous and gentle rather than threatening. Children are expected to behave well if they want a present, but there is no Agactan equivalent of receiving coal or another deliberately unpleasant punishment. In the folklore, a child who has behaved badly receives nothing from Talmar, although this is a traditional warning to children rather than a description of how parents generally handle presents.
 
-### The Hearth-Shoe Tradition
 
-One of the oldest Talmar traditions is the **hearth-shoe**.
+### Talmar's workshop
 
-On Christmas Eve, children clean and polish a pair of shoes and leave them near the hearth or against a wall before going to bed.
+Grandfather Talmar's workshop is located in Tlelmund.
 
-During the night, Talmar fills the shoes with **sweets, nuts and small toys**, with larger presents left nearby.
+Unlike the extensive mythology surrounding Santa Claus's workshop, comparatively little folklore exists concerning Talmar's workplace or its operations.
 
-Some families also leave refreshments for Talmar on Christmas Eve. In the tropical territories of [[Aquatrip]] and the [[Savtrio Islands]], rum and tropical cocktails are traditional choices.
+It is generally depicted as a modest workshop in which Talmar and a small number of associates manufacture toys. His associates are typically portrayed as mortal human employees rather than supernatural beings.
+
+The relatively modest scale of the workshop reflects Talmar's responsibility for delivering presents to children in Agacta rather than throughout the world.
+
+Unlike Santa Claus in many international depictions, Talmar is not traditionally portrayed as having a wife.
 
 ## Regional traditions
 
@@ -437,6 +458,14 @@ Christmas festivities in [[Kalisto]] and the surrounding northern areas include 
 ### Nleto
 
 [[Nleto]] is particularly associated with Grandfather Talmar's appearances at its Christmas market. He is known for interacting with shoppers and occasionally helping vendors at their stalls.
+
+### Mountain resorts
+
+The Christmas and Candlemas holiday periods are important to Agacta's mountain tourism industry, particularly in [[Tleve]], which is well known for its mountain resorts.
+
+The continuation of Christmas throughout January means that visitors can experience the festive atmosphere well beyond the traditional Christmas holiday.
+
+The school holiday during the week of Candlemas provides a further opportunity for families to visit mountain resorts towards the end of the festive season.
 
 
 
