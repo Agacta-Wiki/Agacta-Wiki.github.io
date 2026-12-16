@@ -513,15 +513,19 @@ A distinctive feature is the tradition of attending **two Christmas services**, 
 
 The Christmas Eve service is the more traditional of the two. Christmas morning celebrates the birth of Jesus with a characteristically Amarcan welcome involving extensive singing and brightly coloured summer clothing. Girls and young women traditionally wear bright dresses and attend barefoot.
 
-Afterwards, communities hold large **Christmas meals on the beach**. Families bring dishes to communal tables and deliberately provide more food than they require themselves so that people unable to provide their own meal can participate freely.
 
-Candlemas has a similar pattern of church services, colourful clothing and communal beach dining.
+Spending part of Christmas Day at the beach is popular in Aquatrip, with families enjoying swimming, picnics and other recreational activities. However, as in mainland Agacta, Christmas dinner is traditionally eaten at home with family, although some choose to dine at beachfront restaurants.
+
+Similar customs are associated with Candlemas, including church services, colourful summer clothing, visits to the beach and family meals.
+
 
 ### Savtrio Islands
 
-The [[Savtrio Islands]] share several Christmas traditions with [[Aquatrip]], including the two Christmas services, colourful summer clothing and communal Christmas meals on the beach.
+The [[Savtrio Islands]] share several Christmas traditions with [[Aquatrip]], including the two Christmas services, colourful summer clothing and spending part of Christmas Day at the beach.
 
-Savtrio is also a major Christmas tourism destination for mainland Agactans seeking a tropical Christmas. Visitors frequently participate in the local services and beach celebrations.
+Christmas dinner is typically eaten at home with family, although dining at beachfront restaurants is also popular.
+
+Savtrio is a major Christmas tourism destination for mainland Agactans seeking a tropical Christmas. Visitors frequently participate in local Christmas celebrations.
 
 In the weeks preceding Christmas, shops in tourist resorts commonly sell the brightly coloured dresses traditionally worn by girls and young women at the Christmas morning service. These are particularly popular with mainland visitors whose children participate in the local celebrations.
 
