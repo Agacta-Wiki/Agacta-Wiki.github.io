@@ -134,6 +134,142 @@ Christmas is celebrated in broadly similar ways by Unitarians, Catholics, Reform
 **Catholics**, and particularly **Reformed Catholics**, have maintained the tradition of **Midnight Mass** on Christmas Eve. **Unitarians** do not traditionally hold midnight Christmas services, typically worshipping on Christmas Eve afternoon or Christmas Day morning. Religious participation varies between families, and many Agactans celebrate Christmas without attending church.
 
 
+## Christmas music, film and television
+
+Christmas entertainment remains prominent throughout the Agactan festive season, including the Long Christmas and Candlemas. International Christmas films, television programmes and music are widely enjoyed alongside domestic productions.
+
+The continued presence of Christmas entertainment throughout January distinguishes Agactan broadcasting from that of many other countries, where festive programming largely concludes shortly after New Year.
+
+### Christmas Eve cartoon block
+
+One of the longest-established Christmas television traditions in Agacta is the annual Christmas Eve cartoon block.
+
+The tradition originated in the 1970s, initially consisting of the 1964 Christmas episode of The Flintstones, two or three Looney Tunes cartoons and an episode of Scooby-Doo. The selection evolved as additional Christmas specials became available.
+
+The block adopted its present format in 1989 and has remained largely unchanged for several decades.
+
+The traditional running order is:
+
+1. Gift Wrapped
+2. Weasel While You Work
+3. Scooby-Doo: The Ghost of Bigfoot
+4. The Iceman Ducketh
+5. A Garfield Christmas Special
+6. Rotating Looney Tunes cartoon
+7. The Fright Before Christmas
+8. A Flintstone Christmas (1977)
+
+The sixth slot rotates between four cartoons:
+
+- Snow Excuse
+- Snow Business
+- Bugs Bunny's Christmas Carol
+- Riff Raffy Daffy
+
+The programme combines Christmas specials with winter-themed cartoons and has become a familiar part of Christmas Eve television for successive generations of Agactans.
+
+### Christmas films
+
+Agacta shares many of its favourite Christmas films with other countries, although certain international productions have acquired a particularly strong following in Agacta, while some Christmas classics popular elsewhere have made relatively little cultural impact.
+
+Films particularly associated with the Agactan Christmas season include:
+
+| Film | Year |
+| --- | --- |
+| It's a Wonderful Life | 1946 |
+| Die Hard | 1988 |
+| Scrooged | 1988 |
+| National Lampoon's Christmas Vacation | 1989 |
+| Home Alone | 1990 |
+| The Muppet Christmas Carol | 1992 |
+| Groundhog Day (The Longest Candlemas) | 1993 |
+| The Santa Clause | 1994 |
+| Eyes Wide Shut | 1999 |
+| [[The Talmar Clause]] | 2000 |
+| How the Grinch Stole Christmas | 2000 |
+| Love Actually | 2003 |
+| Bad Santa | 2003 |
+| Mr. Popper's Penguins | 2011 |
+
+It's a Wonderful Life is particularly associated with older generations, although it remains popular across age groups.
+
+Home Alone is a regular fixture of Christmas television programming and is also frequently broadcast around Candlemas.
+
+The 1994 American film The Santa Clause is particularly popular despite Santa Claus having only a secondary role in Agactan Christmas folklore. However, the majority of Agactans regard its domestic remake, The Talmar Clause, as the superior film.
+
+### A Christmas Carol
+
+Although numerous adaptations of Charles Dickens's A Christmas Carol have been released in Agacta, two versions have achieved particularly enduring popularity: Scrooged and The Muppet Christmas Carol.
+
+Which of the two constitutes the superior adaptation is a recurring subject of discussion among Agactans, with a popular joke suggesting that anyone who favours another adaptation cannot truly be Agactan.
+
+Most other adaptations performed poorly at the Agactan box office and are rarely broadcast on television.
+
+The principal exception is the 2009 animated adaptation starring Jim Carrey, which enjoys some popularity but remains a distant third behind the two established favourites.
+
+### Jim Carrey and Christmas
+
+Canadian actor Jim Carrey has a particularly strong association with Christmas in Agactan popular culture.
+
+His 2000 film How the Grinch Stole Christmas is particularly popular among millennials and Generation Z, although it also enjoys considerable popularity among older viewers.
+
+Mr. Popper's Penguins (2011), despite not generally being regarded internationally as a Christmas film, has become an established festive favourite in Agacta.
+
+Penguins are native to Agacta, with substantial populations in [[Tlemund]] and [[Ulos]] and smaller populations in northern mainland Agacta. Consequently, penguins have a considerably stronger association with Christmas in Agactan culture than in much of Europe or North America.
+
+Mr. Popper's Penguins is particularly associated with Candlemas television programming.
+
+### The Longest Candlemas
+
+The American comedy Groundhog Day (1993) occupies a distinctive place in Agactan festive culture and is particularly associated with Candlemas Day.
+
+The film was originally released in Agacta under the title The Longest Candlemas.
+
+The original Ido-language dub was produced during a period when Agactan dubbing frequently took considerable creative liberties with international productions. The American Groundhog Day celebrations were consequently presented as a local Candlemas tradition observed in the town in which the film takes place.
+
+As original-language versions with subtitles became increasingly predominant during the 2000s, audiences became more familiar with the film's original English title.
+
+Both Groundhog Day and The Longest Candlemas are now commonly used in Agacta.
+
+The film is widely regarded as the quintessential Candlemas film.
+
+### The Talmar Clause
+
+[[The Talmar Clause]] (2000) is an Agactan Christmas fantasy comedy produced by ATV's cinema division in association with Pathé.
+
+An affectionate and deliberately self-referential remake of The Santa Clause (1994), the film adapts the American production to Agactan Christmas folklore, replacing Santa Claus with [[Grandfather Talmar]].
+
+It was the first mainstream cinematic production to feature Grandfather Talmar as the central figure in its plot.
+
+The film was an immediate success upon its cinematic release and has been a fixture of Agactan Christmas television programming since 2001.
+
+Its dialogue is widely quoted in Agactan popular culture, including outside the Christmas season.
+
+Despite its continuing popularity and decades of speculation concerning possible follow-up productions, no sequel has been made.
+
+### Christmas films with limited popularity
+
+Several films regarded as Christmas classics elsewhere have failed to achieve comparable popularity in Agacta.
+
+Elf (2003) was unsuccessful at the Agactan box office and subsequently failed to develop a substantial following through television broadcasts. Although it occasionally appears in contemporary Christmas schedules, it is not generally regarded as an Agactan Christmas classic.
+
+Miracle on 34th Street was released directly to video in Agacta and remains comparatively obscure.
+
+Most adaptations of A Christmas Carol other than Scrooged, The Muppet Christmas Carol and, to a lesser extent, the 2009 animated adaptation have similarly failed to develop substantial followings.
+
+### Christmas carols
+
+Agactan Christmas music includes internationally recognised carols alongside traditional domestic compositions.
+
+Traditional Agactan Christmas carols include:
+
+- Kanta, Kanta, Kristnasko Venas
+- Lumo tra la Nokto
+- Stelo Super la Maro
+
+The songs form part of the wider festive musical repertoire and are suitable for traditional choral performances as well as other seasonal arrangements.
+
+
 
 ## Food
 

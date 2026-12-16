@@ -44,7 +44,7 @@ Voters cast separate ballots for a constituency candidate and a county party lis
 
 Constituency MPs are elected through single-member constituencies using the first-past-the-post system.
 
-The party-list vote determines each party's overall proportional entitlement within a county using the D'Hondt method, subject to a 5% electoral threshold.
+Parties qualify for list seats with at least 5% of valid list votes nationwide. A registered regional party can also qualify with at least 5% of the combined valid list votes in the counties it contests. List seats are then allocated separately in each county using D'Hondt, taking constituency seats already won into account.
 
 Constituency seats won by a party are deducted from its proportional entitlement, with the remaining seats allocated from its county party list.
 
@@ -163,7 +163,7 @@ National party-list vote percentages exclude blank and invalid ballots.
 
 ### Party-list vote percentages
 
-The largest party in each county is indicated in bold. County-level percentages include blank ballots in accordance with the calculation of the electoral threshold.
+The largest party in each county is indicated in bold. The county percentages in this table include blank ballots in their denominator.`
 
 | County | KON | SOC | LIB | GPA | AMB | Regional |
 |---|---:|---:|---:|---:|---:|---:|
@@ -328,14 +328,14 @@ The Socialists were the party with the highest proportion of directly elected MP
 
 ### Geographical distribution of support
 
-| Party | Counties won in list vote | Counties with constituency MPs | Counties with parliamentary representation |
-|---|---:|---:|---:|
-| Constitution Party | 15 | 19 | 19 |
-| Socialist Party | 4 | 14 | 19 |
-| Liberal Party | 0 | 7 | 16 |
-| Agacta Left Bloc | 0 | 2 | 7 |
-| Green Party | 0 | 3 | 9 |
-| Ulos Party | 0 | 0 | 1 |
+| Party              | Counties won in list vote | Counties with constituency MPs | Counties with parliamentary representation |
+| ------------------ | ------------------------: | -----------------------------: | -----------------------------------------: |
+| Constitution Party |                        15 |                             19 |                                         19 |
+| Socialist Party    |                         4 |                             14 |                                         19 |
+| Liberal Party      |                         0 |                              7 |                                         16 |
+| Agacta Left Bloc   |                         0 |                              2 |                                          8 |
+| Green Party        |                         0 |                              3 |                                         10 |
+| Ulos Party         |                         0 |                              0 |                                          1 |
 
 Constitution and the Socialists were the only parties to secure parliamentary representation in every county.
 
